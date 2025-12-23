@@ -18,6 +18,7 @@ function Hero() {
           loop
           muted
           playsInline
+          preload="auto" 
           className="absolute inset-0 w-full h-full object-cover min-h-screen"
         >
           <source src={heroVideo} type="video/mp4" />
